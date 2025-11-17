@@ -68,12 +68,16 @@ print(head * 3)
 
 #문자열 슬라이싱 : 인덱스와 범위를 통해 문자열을 잘라낼수 있다.
 engStr = "Hello Python Good"
+
 #0번 인덱스 : H
 print(engStr[0])
+
 #0~3까지의 범위에서 3 앞까지만 가져온다. 즉 0~2까지이므로 : Hel
 print(engStr[:3])
+
 #1~2까지만 슬라이싱 한다. : el
 print(engStr[1:3])
+
 #1~끝까지 슬라이싱 한다. 
 print(engStr[1:])
 
